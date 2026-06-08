@@ -49,6 +49,6 @@ if csv_files:
 
 gold_df.show()
 
-print("Gold Layer Completed  Successfully")
+print("Gold Layer Completed  Successfully ok ")
 
 spark.stop()
